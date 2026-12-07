@@ -1,5 +1,7 @@
 # Physical drag coefficient from NRLMSIS - design
 
+**Status (2026-11-26): built as an opt-in and merged as #54, with the MATLAB port in #57. The project is complete.**
+
 Drafted 2026-11-24. Item 1 of the drag roadmap the user set that day (physical
 Cd, then a Sentinel-1 panel model, then winds, then MSIS for the lifetime
 estimate / Orbit tab, then MSIS for launches). Serves audit B2 ("Cd stays a

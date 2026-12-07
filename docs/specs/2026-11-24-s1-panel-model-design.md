@@ -1,5 +1,7 @@
 # Sentinel-1 panel model for drag - design probe
 
+**Status (2026-11-26): not built. On 2026-11-24 the user chose to skip it, since the probe below shows it would not move the Sentinel-1 arcs. The project is complete.**
+
 **Date:** 2026-11-24. **Branch:** `panel-model` (off `physical-cd`).
 **Roadmap item 2** of the drag work (memory: drag roadmap after MSIS).
 **Outcome so far:** the probe says a drag panel model will not move the

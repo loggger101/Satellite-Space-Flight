@@ -1,5 +1,7 @@
 # MATLAB export: theme-aware figures, orbit transfers, diagnostics, 3-D animation, saving
 
+**Status (2026-11-26): built and merged as #37. The project is complete.**
+
 Date: 2026-11-17. Approved in chat ("Approve design").
 
 ## Goal

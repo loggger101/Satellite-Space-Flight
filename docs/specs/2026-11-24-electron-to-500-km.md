@@ -1,5 +1,7 @@
 # Electron to 500 km SSO - finding (no defect)
 
+**Status (2026-11-26): closed. A finding, not a defect; nothing to build. The project is complete.**
+
 **Date:** 2026-11-24. Found while probing ascent air (docs/specs/
 2026-11-24-msis-launch-design.md): the Electron preset with 200 kg failed to
 reach a 500 km circular sun-synchronous orbit by direct insertion, under

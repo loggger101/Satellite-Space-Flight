@@ -1,5 +1,10 @@
 # MATLAB toolkit
 
+**Status (2026-11-26): complete.** This toolkit is one half of the project's
+MATLAB side. The other is *Export MATLAB* in the app (or `python -m
+satflight.matlab_export`), which writes a run as a live script that runs it
+inside MATLAB on a port of the simulator's engine; see [Using it from MATLAB](../README.md#using-it-from-matlab).
+
 Build Satellite Space Flight scenarios in MATLAB, run them through the
 simulator without graphics, and analyse the results as MATLAB tables and
 plots. The simulator itself stays in Python: these functions write the same

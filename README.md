@@ -6,17 +6,42 @@ Build scenarios with any number of satellites in any orbits, or launch them
 on multi-stage rockets from anywhere on Earth, then calculate and watch them
 evolve under real perturbing forces.
 
-**Status (2026-11-26): complete.** The project set out to map Sentinel-1A and
-1C and their constellation phasing against ESA's precise orbits, and it does:
-- eleven months of precise orbits (July 2025 to May 2026) studied;
-- the pair's measured phasing as the opening scenario, each satellite held on
-  its ground tracks;
-- a launch from Vandenberg into those slots;
-- a live phasing view in Telemetry;
-- a MATLAB export that carries all of it.
+**Status (2026-11-26): complete. No further work is planned.**
+The project set out to map Sentinel-1A and
+1C and their constellation phasing against ESA's precise orbits, and it does.
+The finished project has three parts:
 
-See [Sentinel-1 precise orbits](#sentinel-1-precise-orbits) for the results and
-[docs/SCOPE.md](docs/SCOPE.md) for what is modelled and what was left out.
+1. **The simulator:** the numpy physics engine and pygame front end described
+   below, with rocket launches from any pad on Earth.
+2. **Sentinel-1A and 1C, validated against real data.** The ground truth is
+   ESA's precise orbit files (POEORB, a few cm accurate, one per satellite per
+   day). Eleven months of them (July 2025 to May 2026) are studied, together
+   with IERS polar motion and UT1, CelesTrak and NOAA space weather for
+   NRLMSIS, and the EGM2008 gravity field from ICGEM. Fitted to one day and
+   flown on, the simulator keeps Sentinel-1 within about 9-10 m along-track
+   after a day (median over 96 weekly arcs). From the study come:
+   - the pair's measured phasing as the opening scenario (1C 176.3 deg behind
+     1A), each satellite held on its ground tracks;
+   - a launch from Vandenberg into those slots;
+   - a live phasing view in Telemetry.
+
+   The data stay outside the repository (about 0.5 GB). The `tools/fetch_*.py`
+   scripts download them again; see
+   [Sentinel-1 precise orbits](#sentinel-1-precise-orbits).
+3. **The MATLAB converter.** *Export MATLAB* (or `python -m
+   satflight.matlab_export`) turns any simulation into a MATLAB live script
+   that runs it again inside MATLAB (Python is needed only for NRLMSIS drag
+   and the optional cross-check). It carries a MATLAB port of the whole
+   engine ([`satflight/matlab_runtime.m`](satflight/matlab_runtime.m), about
+   7,400 lines): the propagators and every force, rocket ascents, the launch
+   planner, the event log, and the phasing with ESA's measured values beside
+   it. By default it also cross-checks itself against the Python run. The
+   [`matlab/`](matlab/README.md) toolkit builds scenarios and reads results
+   from MATLAB. See [Using it from MATLAB](#using-it-from-matlab).
+
+See [docs/analysis/sentinel1/report.md](docs/analysis/sentinel1/report.md) for
+the full study and [docs/SCOPE.md](docs/SCOPE.md) for what is modelled and
+what was left out.
 
 ## Start it
 
@@ -449,8 +474,8 @@ a twin to watch its radial, along-track and cross-track gap to the truth
 (about 30-60 m after a day, then kilometres once the real satellite trims its
 orbit and the twin does not). Scenarios can use the same orbit types:
 `{"type": "replay", "mission": "S1A", "until": "2025-07-09"}` follows a
-recording, `{"type": "precise", "mission": "S1A"}` starts a twin on it. The plan for the rest of this work (EGM2008, fitting,
-replay, reports) is in
+recording, `{"type": "precise", "mission": "S1A"}` starts a twin on it. The plan this work followed (EGM2008, fitting, replay,
+reports), every step now done, is in
 [docs/specs/2026-11-18-sentinel1-poeorb-plan.md](docs/specs/2026-11-18-sentinel1-poeorb-plan.md).
 
 July 2025 to May 2026 is studied in

@@ -1,5 +1,7 @@
 # Thermospheric winds - design probe
 
+**Status (2026-11-26): not built. On 2026-11-24 the user chose to skip it, since winds are an order of magnitude below the density error (section 2). The project is complete.**
+
 **Date:** 2026-11-24. **Branch:** `winds` (off `physical-cd`).
 **Roadmap item 3** of the drag work. The user's rule: try HWM14; if it does
 not install or does not pass, fall back to super-rotation and say so loudly.

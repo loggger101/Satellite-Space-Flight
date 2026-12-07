@@ -1,5 +1,7 @@
 # MATLAB export: what is still missing (2026-11-22)
 
+**Status (2026-11-26): every gap below is closed (merged in #45 to #48, #51, #53, #57, #58, #60 and #62). The project is complete.**
+
 Found while porting the Sun, Moon and sunlight pressure (step 6a of
 [2026-11-18-sentinel1-poeorb-plan.md](2026-11-18-sentinel1-poeorb-plan.md),
 branch `matlab-sun-moon-srp`, worktree `C:\Users\Loggg\worktrees\ssf-matlab-port`).

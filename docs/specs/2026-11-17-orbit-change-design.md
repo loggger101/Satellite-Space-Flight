@@ -1,5 +1,7 @@
 # Changing a satellite's orbit by user input - design
 
+**Status (2026-11-26): built and merged as #36. The project is complete.**
+
 Approved 2026-11-17. One of the project's main points is to model an established
 satellite transfer into a different orbit. Plan maneuver (key B) already flies
 Hohmann, bi-elliptic, circularize, plane change, rendezvous and finite burns; this

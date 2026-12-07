@@ -1,5 +1,7 @@
 # NRLMSIS for launches - design probe
 
+**Status (2026-11-26): built and merged as #56, with the MATLAB port in #58. The project is complete.**
+
 **Date:** 2026-11-24. **Branch:** `msis-launch` (off `msis-lifetime`).
 **Roadmap item 5** of the drag work. Proof bar: checked against reference
 values.

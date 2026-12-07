@@ -1,5 +1,7 @@
 # NRLMSIS for the lifetime estimate and the Orbit tab - design
 
+**Status (2026-11-26): built and merged as #55. The project is complete.**
+
 **Date:** 2026-11-24. **Branch:** `msis-lifetime` (off `physical-cd`).
 **Roadmap item 4** of the drag work. Proof bar for this item: checked against
 reference values (not the Sentinel-1 arcs).

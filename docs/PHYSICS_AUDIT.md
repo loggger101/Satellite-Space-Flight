@@ -10,6 +10,11 @@ cross-check against the simulator still holds. Parts B and D are unchanged
 apart from what the fixes needed: B3 (a minimal propellant budget), B5, D50
 and D52.
 
+**Final status (2026-11-26): the project is complete.** Part A is closed as
+above. Parts B, C and D were a menu, not a plan: later work took what it
+needed from them (B18, the lifetime estimate, in #33; B2 and D2, a better
+atmosphere in the drag force, in #52 and #54), and nothing more will be built. See [SCOPE.md](SCOPE.md).
+
 This is an audit of the physical calculations only. It covers forces, frames
 and time, orbital elements, the integrators and analytic propagators, maneuvers
 and planners, events, the launch model, and the derived readouts in the Orbit

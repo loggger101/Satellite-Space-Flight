@@ -1,7 +1,12 @@
 # Scope
 
-**Status (2026-11-26): the project is complete.** The Sentinel-1A/1C goal below
-is met, with the pair's phasing as the README describes. The accuracy work
+**Status (2026-11-26): the project is complete, and no further work is
+planned.** The Sentinel-1A/1C goal below is met, with the pair's phasing as
+the README describes. The finished project is the simulator, the Sentinel-1
+study validated against ESA's precise orbits (July 2025 to May 2026), and the
+MATLAB converter: *Export MATLAB* writes any run as a live script that runs
+it again on a MATLAB port of the engine, Sentinel-1 forces and phasing
+included. The accuracy work
 closed on 2026-11-25: the items under "Not modelled" are parked, not planned.
 The real data end on 2026-05-31. In June 2026 ESA moved 1C to trail 1A by
 207 deg, onto other tracks, and the project does not follow it there.
